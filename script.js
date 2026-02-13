@@ -2,8 +2,7 @@
 let lastFireworksTime = 0;
 function updateCountdown() {
     const now = new Date();
-    // const tet = new Date(2026, 1, 17, 0, 0, 0);
-    const tet = new Date(2026, 1, 13, 15, 40, 0);
+    const tet = new Date(2026, 1, 17, 0, 0, 0);
     const diff = tet - now;
 
     let days = 0, hours = 0, minutes = 0, seconds = 0;
